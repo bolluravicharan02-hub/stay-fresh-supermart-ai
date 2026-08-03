@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+credentials/*
+!credentials/.gitkeep
+
+# Runtime data
+logs/*
+!logs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Test and coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
